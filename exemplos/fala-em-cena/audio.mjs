@@ -9,5 +9,6 @@ const sons = [
   ["passagens/deslize.ogg", T.chave + 0.25, -10], ["objetos/interruptor.ogg", T.liga + 0.28, -3], ["objetos/aviso-certo.ogg", T.liga + 0.45, -14], ["passagens/vento-3.ogg", T.liga + 0.4, -12],
   ["subidas/onda-ao-contrario.ogg", pal(3, 4), -13], ["graves/impacto.ogg", pal(3, 4) + 0.02, -12], ["passagens/vento-2.ogg", T.marca + 0.25, -10], ["objetos/plop.ogg", T.marca + 0.66, -6], ["graves/sub-curto.ogg", T.marca + 0.7, -10],
 ];
-const musica = fs.existsSync(path.join(aqui, "audio/musica.wav")) ? { arq: "audio/musica.wav", db: FALA.comVoz ? -9 : -3 } : undefined;
-console.log(mixar({ aqui, dur: T.fim, voz: FALA.comVoz ? "audio/voz.wav" : undefined, sons, musica }));
+const comVoz = fs.existsSync(path.join(aqui, "audio/voz.wav")) && !process.argv.includes("--sem-voz");
+const musica = fs.existsSync(path.join(aqui, "audio/musica.wav")) ? { arq: "audio/musica.wav", db: comVoz ? -9 : -3 } : undefined;
+console.log(mixar({ aqui, dur: T.fim, voz: comVoz ? "audio/voz.wav" : undefined, sons, musica }));

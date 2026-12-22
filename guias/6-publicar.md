@@ -20,6 +20,8 @@ Mande o arquivo pelo Google Drive, AirDrop ou cabo. **Pelo WhatsApp, envie como 
 ## Legenda
 Peça "me dá a legenda". A primeira linha é a que aparece antes do "mais": tem de fazer sentido sozinha. Duas ou três hashtags específicas valem mais que vinte genéricas.
 
+Usou foto antiga ou de acervo? A origem das imagens e o aviso de que foi feito com ajuda de IA vão **aqui**, nas últimas linhas, e não dentro do vídeo.
+
 ## Outros tamanhos
 > Faz uma versão quadradinha pro feed
 

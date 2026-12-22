@@ -15,5 +15,6 @@ const sons = [
   ["graves/soco.ogg", T.cai + 0.02, -8], ["objetos/blocos-caindo.ogg", T.cai + 0.45, -12, { de: 0.9, ate: 2.3, pico: 0.5, sala: 0.3 }], ...[1, 2, 3].map((i) => ["objetos/plop.ogg", pal(4, i) + 0.3, -13, { lado: (i - 2) * 0.4 }]), risca(pal(4, 4) + 0.2, -7),
   ["passagens/vento-grave.ogg", T.marca + 0.05, -7], ["graves/impacto.ogg", T.marca + 0.22, -5], ["passagens/vento-1.ogg", pal(5, 0) + 0.6, -7], ...[0, 1, 2].map((i) => risca(pal(5, 0) + 0.7 + 0.15 * i, -10)), ["graves/sub-curto.ogg", pal(5, 0) + 0.95, -6],
 ];
-const musica = fs.existsSync(path.join(aqui, "audio/musica.wav")) ? { arq: "audio/musica.wav", db: FALA.comVoz ? -8 : -3, abafa: [[T.escuro, T.letra, -4], [T.apaga, T.codigo, -6]] } : undefined;
-console.log(mixar({ aqui, dur: T.fim, voz: FALA.comVoz ? "audio/voz.wav" : undefined, sons, musica }));
+const comVoz = fs.existsSync(path.join(aqui, "audio/voz.wav")) && !process.argv.includes("--sem-voz");
+const musica = fs.existsSync(path.join(aqui, "audio/musica.wav")) ? { arq: "audio/musica.wav", db: comVoz ? -11 : -3, abafa: [[T.escuro, T.letra, -4], [T.apaga, T.codigo, -6]] } : undefined;
+console.log(mixar({ aqui, dur: T.fim, voz: comVoz ? "audio/voz.wav" : undefined, sons: sons.map(([a, t, db, o]) => [a, t, db - (comVoz ? 4 : 0), o]), musica }));

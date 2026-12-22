@@ -5,6 +5,8 @@ description: Vídeo de lançamento de app, site, sistema, curso ou produto digit
 
 # Lançamento
 
+**Primeiro, a pergunta da voz** (seção 0 de `/diretor`), se ainda não foi feita. Este estilo foi pensado pra funcionar sem narração, então pode recomendar o caminho 3.
+
 Exemplo completo e funcionando: `exemplos/lancamento-de-app` (o Rachou, um app inventado que divide a conta do bar). Leia `cenas.js` dele antes de começar.
 
 ## A ideia

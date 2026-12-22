@@ -1,0 +1,8 @@
+/* Letras de mini documentário, à parte pra não pesar nos outros estilos. Livres pra uso comercial (LICENCAS.txt). Usar no index.html junto de fontes.css
+   Playfair: história, museu, tradição.  Bowlby com Instrument: anos 60, cartaz, espaço.  Barlow: carimbo, etiqueta, data */
+@font-face { font-family: Playfair; src: url("../fontes/playfair-900-italico.woff2"); font-weight: 900; font-style: italic; }
+@font-face { font-family: Playfair; src: url("../fontes/playfair-900.woff2"); font-weight: 900; font-style: normal; }
+@font-face { font-family: Playfair; src: url("../fontes/playfair-500-italico.woff2"); font-weight: 500; font-style: italic; }
+@font-face { font-family: Bowlby; src: url("../fontes/bowlby-one.woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: Instrument; src: url("../fontes/instrument-serif-italico.woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: Barlow; src: url("../fontes/barlow-condensed-600.woff2"); font-weight: 600; font-style: normal; }

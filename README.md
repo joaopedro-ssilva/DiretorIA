@@ -9,6 +9,9 @@ sem saber programar: você conversa, assiste e diz o que mudar.
 |:---:|:---:|
 | ![Uma bola vermelha que é agulha de edição, luz de câmera, cursor, ponto final e o pingo do i da marca](imagens/feito-por-ia.gif) | ![Um círculo que vira relógio, máquina de lavar, botão, sol e a última letra da marca](imagens/fala-em-cena.gif) |
 | Agência, tecnologia, curso, marca que quer parecer mais cara | Negócio, serviço, loja |
+| **Mini documentário, antigo** | **Mini documentário, anos 60** |
+| ![A Mona Lisa some da parede, o Louvre de 1911 e a foto do homem que levou o quadro](imagens/roubo-da-mona-lisa.gif) | ![Um pôr do sol que vira uma explosão no espaço, um mapa do Pacífico e um foguete](imagens/bomba-no-espaco.gif) |
+| História real, curiosidade, história de marca | Ciência, espaço, guerra fria, "você sabia" |
 | **Cartaz que fala** | **Lançamento de app** |
 | ![Letras gigantes que esticam, uma escrita à mão e um código que se desmonta](imagens/cartaz-que-fala.gif) | ![Uma conta de bar que se divide em quatro dentro de um aplicativo](imagens/lancamento-de-app.gif) |
 | Ideia, opinião, portfólio, evento | App, site, sistema, curso |
@@ -16,10 +19,11 @@ sem saber programar: você conversa, assiste e diz o que mudar.
 | ![Três monstros de giz que viram um casaco, uma poltrona e um violão quando a luz acende](imagens/comodo-psicologia.gif) | ![Um fio embolado que se estica e desenha uma sala inteira](imagens/vao-interiores.gif) |
 | Psicologia, saúde, ideia abstrata | Arquitetura, decoração, reforma, imóvel |
 
-Os seis foram feitos inteiros com este pacote. Dois falam do próprio DiretorIA e quatro são de marcas inventadas. O código de cada um está em [`exemplos/`](exemplos): depois de baixar, abra o
-`index.html` da pasta e o vídeo toca com música e efeitos.
+Os oito foram feitos inteiros com este pacote. Dois falam do próprio DiretorIA, dois contam histórias reais, com a fonte de cada fato, e quatro são de marcas inventadas. O código de cada um está em [`exemplos/`](exemplos): depois de baixar, abra o
+`index.html` da pasta e o vídeo toca com som.
 
-> "Feito por IA" e "Desenho que vira cômodo" têm narração no vídeo original. Aqui eles vêm sem a voz, que foi gerada no plano grátis da ElevenLabs só pra teste. No seu vídeo, a voz é a que você escolher.
+**Seis são narrados**, com vozes da ElevenLabs. "Lançamento de app" e "Desenho que vira cômodo, sem narração" foram pensados pra funcionar só com texto e música. No seu vídeo você escolhe: voz gerada, a sua gravada no
+celular, ou nenhuma. O Claude pergunta antes de começar.
 
 ## Começar
 
@@ -34,10 +38,11 @@ Nunca fez nada parecido? Os guias levam pela mão:
 |---|---|---|
 | 1 | [Instalar](guias/1-instalar.md) | 15 min |
 | 2 | [Seu primeiro vídeo](guias/2-primeiro-video.md) | 40 min |
-| 3 | [Voz com a ElevenLabs](guias/3-voz-elevenlabs.md) | 10 min, opcional |
+| 3 | [Voz com a ElevenLabs](guias/3-voz-elevenlabs.md), explicada pra quem nunca ouviu falar | 10 min, opcional |
 | 4 | [Música e efeitos](guias/4-musica-e-efeitos.md) | |
 | 5 | [Pedir bem](guias/5-pedir-bem.md) | |
 | 6 | [Publicar](guias/6-publicar.md) | |
+| 7 | [Estudo: como se faz um mini documentário](guias/7-mini-documentario.md), cena a cena | 15 min de leitura |
 | ? | [Problemas comuns](guias/problemas.md) | |
 
 ## As skills
@@ -73,6 +78,7 @@ reposiciona o vídeo inteiro.
 | Este pacote | grátis |
 | Claude | assinatura paga, [ver planos](https://claude.com/pricing) |
 | ElevenLabs | opcional. O plano grátis é **só pra teste**; uso comercial pede plano pago ([detalhes](guias/3-voz-elevenlabs.md)) |
+| Fotos e pinturas antigas | grátis: o kit procura só em acervo de uso livre |
 | Música, fontes e efeitos do kit | grátis, inclusive em uso comercial, menos os 17 sons de clique e câmera, que não têm licença escrita ([créditos](CREDITOS.md)) |
 
 ## O que ele não faz
@@ -89,4 +95,4 @@ reposiciona o vídeo inteiro.
 
 ## Licença
 
-Código e textos: [MIT](LICENSE). Fontes e sons têm licença própria, todas livres: [CREDITOS.md](CREDITOS.md). O vídeo que você fizer é seu.
+Código e textos: [MIT](LICENSE). Fontes, sons, imagens e a narração dos exemplos têm condições próprias: [CREDITOS.md](CREDITOS.md). O vídeo que você fizer é seu.

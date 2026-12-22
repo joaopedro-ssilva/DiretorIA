@@ -10,13 +10,15 @@ Primeiro remédio pra quase tudo: escreva **"roda o preparar e resolve o que fal
 | `/diretor` não aparece | A pasta aberta não é a certa | Abra no Claude a pasta que tem o `README.md` dentro. Ao descompactar, às vezes fica uma pasta dentro da outra |
 | O `index.html` abre em branco | O arquivo foi tirado do lugar | Ele precisa ficar dentro da pasta do DiretorIA, porque usa as peças do kit |
 | O vídeo toca sem som no navegador | A mixagem ainda não foi feita | Peça "faz o som desse vídeo" |
-| Aparece "testando: 40%" por mais de um minuto | Ele está passando por todos os instantes do vídeo atrás de erro. Vídeo com muito desenho demora mais | Espere: se o número anda, está funcionando |
+| Aparece "testando: 40%" por mais de um minuto | Ele está passando por todos os instantes do vídeo atrás de erro. Vídeo com muito desenho ou muita foto demora mais: mini documentário leva vários minutos | Espere: se o número anda, está funcionando |
 | Gravar está muito lento | A versão final tira várias fotos de cada quadro que se mexe, pra dar o borrão de movimento | É normal. Feche outros programas, ou peça uma versão rápida "sem rastro" |
 | O computador trava ao gravar | Muitas janelas ao mesmo tempo | Peça "grava com uma aba só" |
 | "A chave não foi aceita" (401) | Chave cortada, com espaço ou apagada | Cole de novo no arquivo, sem espaço nem aspas |
 | Erro 402 na voz | Essa voz pede plano pago | Escolha uma marcada com ✓, ou assine |
 | Erro 429 | Pedidos demais ao mesmo tempo, ou acabou o crédito | Espere um minuto. Peça "vê quanto crédito tenho" |
 | A voz fala "IA" como em inglês | O kit já corrige, menos se estiver grudado em outra letra | Peça "conserta a pronúncia de ..." |
+| "O site está ocupado" ao procurar foto | O acervo segura quem pede rápido demais | Espere alguns minutos e peça de novo. Ele já tenta sozinho algumas vezes |
+| O recorte da pessoa saiu com pedaço faltando | O programa que tira o fundo se confundiu com cabelo, chapéu ou fundo escuro | Peça "usa essa foto inteira, numa moldura", ou mande outra foto |
 | A animação não acompanha a voz | O texto mudou depois da voz | Peça "gera a voz de novo com o texto atual" |
 
 ## O que ele instala no seu computador

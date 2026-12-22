@@ -12,6 +12,7 @@ dá pra mudar uma palavra e gravar de novo, e não existe "exportou diferente".
 
 ## Passo a passo
 
+0. **Voz perguntada?** Todo vídeo novo começa pela pergunta da seção 0 de `/diretor` (conectar a ElevenLabs, gravar a própria voz ou ir sem voz), mesmo quando a pessoa já chega com o texto
 1. **Texto aprovado** (`/diretor`) e pasta criada: `node $KIT/novo.mjs <nome> --de=<exemplo>`. Preencha `ficha.md`
 2. **Tempo das palavras:** escreva `roteiro.txt`, rode `node $KIT/voz.mjs muda <pasta>` (`/voz` pros outros modos)
 3. **Plano de cenas em `ficha.md`:** uma linha por frase com *o que se vê* e *como vira a próxima*. Sem passagem, troque o objeto
@@ -35,6 +36,7 @@ dá pra mudar uma palavra e gravar de novo, e não existe "exportou diferente".
 | Fala em cena: cada frase vira um objeto e um vira o outro | `referencia/fala-em-cena.md` | `exemplos/fala-em-cena` |
 | A mesma, em versão estúdio: fundo escuro, luz, volume e letra fina com pesada | `referencia/luz-e-volume.md` | `exemplos/feito-por-ia` |
 | Desenho que vira cômodo: uma linha muda de forma e a luz mostra a cor | `referencia/desenho-vira-comodo.md` | `exemplos/comodo-psicologia`, `exemplos/vao-interiores` |
+| Mini documentário: foto antiga recortada em camadas, câmera que esconde o corte | `referencia/mini-documentario.md` | `exemplos/roubo-da-mona-lisa`, `exemplos/bomba-no-espaco` |
 | Cartaz que fala: letra elástica, escrita à mão, texto que desmonta | `referencia/cartaz-que-fala.md` | `exemplos/cartaz-que-fala` |
 | Lançamento: a tela do produto se transforma | skill `/lancamento` | `exemplos/lancamento-de-app` |
 
@@ -48,15 +50,19 @@ Sempre: `referencia/roteiro.md` (texto e gancho), `referencia/movimento.md` (cur
 | `novo.mjs` | Pasta de vídeo nova |
 | `voz.mjs` | Narração e tempo de cada palavra (`fala.js`) |
 | `trilha.mjs` / `som.mjs` | Música própria em três climas / sintetizador por baixo dela |
+| `trilha-documentario.mjs` | Música de história real, `misterio` ou `espaco`, que cresce e some junto com o texto. Chamada de dentro do `audio.mjs` |
+| `foto.mjs` | Procura foto e pintura de uso livre, baixa anotando o crédito, recorta o fundo e dá cor de época |
 | `mesa.mjs` | Junta voz, música e efeitos no volume certo |
 | `batida.mjs` | Descobre o andamento de uma música |
 | `folha.mjs` | Transforma um vídeo de referência em folhas de quadros |
 | `testar.mjs`, `render.mjs` | Procura erro; fotografa e monta o vídeo |
-| `sons/CATALOGO.md` | 67 efeitos: 50 de domínio público e 17 de um pack sem licença escrita (`cliques-e-cameras`). Anúncio pago ou cliente: preferir os 50, ou avisar a pessoa |
+| `margens.mjs` | Acusa texto fora da margem, em vídeo feito com `camadas.js` |
+| `sons/CATALOGO.md` | 68 efeitos: 51 de domínio público e 17 de um pack sem licença escrita (`cliques-e-cameras`). Anúncio pago ou cliente: preferir os 51, ou avisar a pessoa |
 | `lib/palco.js` | Tela, grão, fontes e o tocador do `index.html` |
 | `lib/cena.js` | `CENA`: curvas, `bloco` e `frase` (texto animado), `passo` (valor por trechos), `tinta`, `risco`, `camera`, `viva` |
 | `lib/luz.js` | `LUZ`: fundo de estúdio, bola polida, sombra, refletor, metal, painel e camada que inclina. Volume sem 3D |
 | `lib/desenho.js` | `DESENHO`: linha de giz que vira outra coisa, sala em perspectiva, luz que revela a cor |
+| `lib/camadas.js` | `CAMADAS`: fotos em profundidades diferentes, câmera, sombra, desfoque e corte escondido. Letras em `lib/fontes-documentario.css` |
 | `lib/elastica.js`, `lib/cartaz.js` | Letra que preenche qualquer caixa; cartaz que cresce na palavra dita e tem olhos |
 | `lib/canetao.js` | Escrita à mão que se escreve e treme |
 | `lib/desmonta.js` | Parede de texto que cai e vira frase |
@@ -69,7 +75,7 @@ O começo de cada arquivo explica como usar.
 - Toda cena pinta o fundo inteiro. Todo elemento de página (DOM) é escondido quando não é a vez dele: `CANETAO` e `CENA.bloco` já somem sozinhos
 - Letra elástica e grade: use `PALCO.t30(t)`, senão o rastro borra o desenho
 - Texto do vídeo só com fonte que está no kit ou na pasta do vídeo. Fonte do sistema muda de computador pra computador
-- Imagem da pessoa: copie pra pasta do vídeo e carregue em `prepara: async () => {...}` de `PALCO.monta`, com `await img.decode()`
+- Imagem da pessoa: copie pra pasta do vídeo (em `arte/`) e carregue em `prepara: async () => {...}` de `PALCO.monta`, com `await img.decode()`
 - Outro formato: `<div id="palco" data-tamanho="1080x1350">` e `--tamanho=1080x1350` no render. Reposicione os textos: não é só cortar
 
 ## 3D

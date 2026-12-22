@@ -21,6 +21,9 @@ Todo tempo do vídeo nasce aqui: `voz.mjs` lê o `roteiro.txt` e grava `fala.js`
 
 **Comece sempre pelo `muda`.** Dá pra animar tudo, aprovar o texto e só depois gastar crédito: ao trocar pela voz, as cenas se ajustam sozinhas.
 
+**Todo vídeo novo começa perguntando da voz**, com as palavras simples da seção 0 de `/diretor`. Se a pessoa caiu direto aqui ou no `/motion` e a linha **Voz** de `ficha.md`
+está vazia, pergunte agora.
+
 ## Primeira vez com a ElevenLabs
 
 Guie pela `guias/3-voz-elevenlabs.md`, um passo por mensagem. Pontos que não podem falhar:
@@ -31,10 +34,12 @@ Guie pela `guias/3-voz-elevenlabs.md`, um passo por mensagem. Pontos que não po
   **antes** de gerar: assinar depois não libera o que já foi gerado. Diga isso antes, não no fim
 - No grátis só funcionam as vozes marcadas com ✓ no comando `vozes`. As brasileiras da biblioteca dão erro 402
 - Preço muda: mande conferir em elevenlabs.io/pricing
+- Pessoa insegura com "API": é a porta que um programa usa pra pedir coisas a outro, e a chave abre essa porta. Ela pode apagar a chave no site a qualquer hora, e tudo que já foi feito continua funcionando
 
 ## Escolher a voz
 
-Mostre três opções com o link da amostra e diga pra quem cada uma combina. Quem decide é o ouvido da pessoa. Voz de vídeo curto pede energia: `--vel=1.08` é um bom
+Mostre três opções com o link da amostra e diga pra quem cada uma combina. Quem decide é o ouvido da pessoa.
+Pelos exemplos: grave e calma pra história e mistério, clara e leve pra serviço, próxima e devagar pra cuidado e saúde, animada pra ideia e tecnologia. Voz de vídeo curto pede energia: `--vel=1.08` é um bom
 começo (0.7 a 1.2). `--solta` controla a emoção: 0.3 é mais viva e imprevisível, 0.6 é mais estável.
 
 ## O roteiro.txt

@@ -3,6 +3,21 @@
 A [ElevenLabs](https://elevenlabs.io) é um serviço que transforma texto em voz muito parecida com a de uma pessoa. O DiretorIA conversa com ela e ainda descobre **o instante de cada palavra**:
 é por isso que a animação acontece junto da fala.
 
+Em todo vídeo novo o Claude pergunta se você quer usar. Este guia é pra você responder sabendo o que está escolhendo.
+
+## Em português claro
+
+| Palavra | O que é |
+|---|---|
+| **ElevenLabs** | Um site. Você escreve, ele fala. A conta é sua, o pagamento (se houver) é direto com eles |
+| **API** | A porta que um programa usa pra pedir coisas a outro. Sem ela, você teria de entrar no site, colar cada frase, baixar o áudio e acertar o tempo na mão |
+| **Chave** | O código que abre essa porta na **sua** conta. É como deixar a chave de casa com alguém: serve pra uma tarefa e você troca a fechadura quando quiser |
+| **Crédito** | O que a voz gasta. Cada letra falada gasta um pouquinho |
+
+Conectar é copiar a chave no site deles e colar num arquivo do seu computador. Só isso. Leva uns 10 minutos, uma vez só, e vale pra todos os vídeos seguintes.
+
+**Quer ouvir antes?** Seis exemplos do pacote são narrados. Abra o `index.html` de [`exemplos/feito-por-ia`](../exemplos/feito-por-ia) ou de [`exemplos/comodo-psicologia`](../exemplos/comodo-psicologia).
+
 ## Você precisa mesmo?
 
 | Opção | Quando | Custa |
@@ -51,6 +66,8 @@ ELEVENLABS_API_KEY=cole_aqui
 ```
 
 **5.** Escreva: `testa a chave`. Ele responde se funcionou e quanto crédito resta.
+
+**Mudou de ideia?** Na mesma página de chaves, apague a chave. O DiretorIA para de usar a sua conta na hora, e os vídeos prontos continuam seus.
 
 > **Nunca cole a chave na conversa**, nem em print, nem no GitHub. Se escapar, volte na página de chaves, apague aquela e crie outra. Leva um minuto. O arquivo da chave já está
 > protegido pra não subir pro GitHub junto com o resto.

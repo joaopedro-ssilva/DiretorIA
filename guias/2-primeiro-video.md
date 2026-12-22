@@ -14,16 +14,26 @@ Escreva do seu jeito. Três exemplos que funcionam:
 
 O `/diretor` no começo chama a parte do pacote que conversa e escreve o texto. Sem ele também funciona.
 
-## 2. Responda e escolha
+## 2. Com voz ou sem voz?
+
+A primeira coisa que ele pergunta é se você quer **narração**. São três caminhos:
+
+- **Conectar a ElevenLabs**, um site que lê o seu texto com voz de gente. Ele guia os cliques, leva uns 10 minutos e é uma vez só ([guia 3](3-voz-elevenlabs.md))
+- **Gravar você**, no celular
+- **Sem voz**, só texto, música e efeitos
+
+Não sabe? Diga "sem voz por enquanto". Dá pra pôr depois e o vídeo se ajusta sozinho.
+
+## 3. Responda e escolha
 
 Ele faz poucas perguntas e propõe **um estilo** e **um texto**. Leia o texto em voz alta. Troque o que você não falaria. Essa é a hora mais barata de mudar: depois
 de animado, tudo custa mais tempo.
 
-## 3. Olhe os quadros parados
+## 4. Olhe os quadros parados
 
 Antes de gravar, ele mostra uma folha com vários momentos do vídeo. Confira nome, preço, telefone e cor.
 
-## 4. Assista e dirija
+## 5. Assista e dirija
 
 Ele vai criar uma pasta em `meus-videos`. Abra o `index.html` dela com dois cliques: o vídeo toca na hora, com som. Embaixo, uma barra mostra o segundo.
 
@@ -31,7 +41,7 @@ Diga o que mudar apontando o segundo:
 
 > Aos 4,2 segundos o texto está pequeno. E a música podia ser mais baixa.
 
-## 5. Peça o arquivo final
+## 6. Peça o arquivo final
 
 > Gostei. Grava a versão final e me dá a capa e a legenda.
 

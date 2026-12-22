@@ -1,0 +1,12 @@
+# Mini documentário: a bomba no espaço, 1962. Fatos e imagens com fonte em fontes.md
+# bpm 104
+# lê 1962 como mil novecentos e sessenta e dois
+[0.3] Isso não é um pôr do *sol*. É uma bomba atômica explodindo no *espaço*.
+[0.45] Julho de *1962*. De uma ilha no meio do Pacífico, os Estados Unidos lançam um *foguete*.
+[0.3] Dentro, uma ogiva quase cem vezes mais forte que a de *Hiroshima*.
+[0.4] Ela explode a quatrocentos *quilômetros* de altura, onde hoje voa a Estação *Espacial*.
+[0.45] No Havaí, a mais de mil quilômetros dali, o céu acende no meio da *noite*. E umas trezentas luzes da rua *apagam*.
+[0.4] O mais *estranho*? Tinha hotel dando festa no terraço, pra *assistir*.
+[0.4] Só que a radiação ficou presa em volta da *Terra*. E estragou pelo menos seis *satélites*.
+[0.4] No ano seguinte, veio o tratado: bomba no espaço, nunca *mais*.
+[0.5] Desde então, céu dessa cor... é só pôr do *sol*.

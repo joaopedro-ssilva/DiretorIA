@@ -1,0 +1,12 @@
+# Mini documentário: o roubo da Mona Lisa, 1911. Fatos e imagens com fonte em fontes.md
+# bpm 96
+# lê 1911 como mil novecentos e onze
+[0.25] E se o quadro mais famoso do mundo só ficou *famoso* porque *sumiu*?
+[0.45] Paris, *1911*. Segunda-feira. O Louvre está *fechado*.
+[0.4] Vincenzo *Peruggia*, que já tinha trabalhado ali, tira a Mona Lisa da *parede*.
+[0.25] E um encanador ainda abre a *porta* pra ele.
+[0.45] O museu só percebe no dia *seguinte*. No lugar dela, quatro *ganchos*.
+[0.4] A polícia desconfia até de *Picasso*.
+[0.45] E aí vem a parte *estranha*. Milhares de pessoas fazem fila pra ver uma parede *vazia*.
+[0.45] Ela passa dois anos escondida num *baú*. Até ele tentar vender, em *Florença*.
+[0.5] Ele queria levar um *quadro*. Criou um *mito*.

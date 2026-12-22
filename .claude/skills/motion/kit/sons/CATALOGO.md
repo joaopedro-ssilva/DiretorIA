@@ -1,8 +1,8 @@
 # Efeitos sonoros do kit
 
-São 67: 50 de domínio público (primeira tabela) e 17 de um pack gratuito de cliques e câmeras (segunda tabela).
+São 68: 51 de domínio público (primeira tabela) e 17 de um pack gratuito de cliques e câmeras (segunda tabela).
 
-## Domínio público (50)
+## Domínio público (51)
 
 Todos vieram do [Freesound](https://freesound.org) com licença **CC0 (domínio público)**: podem ser usados em vídeo comercial,
 sem pagar e sem citar ninguém. A coluna "de quem" está aqui por gentileza e pra você conferir a origem.
@@ -59,6 +59,7 @@ No `audio.mjs` do seu vídeo, use o nome da primeira coluna: `["objetos/plop.ogg
 | `subidas/subida-128bpm.ogg` | 9.2 s | [FX Anti-Gravity Noise Riser 128bpm.wav](https://freesound.org/people/Johnnie_Holiday/sounds/583134/) | Johnnie_Holiday |
 | `subidas/subida-com-batida.ogg` | 2.5 s | [Riser Hit sfx 097](https://freesound.org/people/AudioPapkin/sounds/754771/) | AudioPapkin |
 | `textura/falha-digital.ogg` | 0.7 s | [Glitch SFX - 0.68 sek.wav](https://freesound.org/people/h0p1r4e7o/sounds/673772/) | h0p1r4e7o |
+| `textura/projetor.ogg` | 49.1 s | [8mm Progector sound.wav](https://freesound.org/people/seatlanta00/sounds/517347/) | seatlanta00 |
 | `textura/filme-parando.ogg` | 13.7 s | [Film Pause Effect, Tape Stop](https://freesound.org/people/Kinoton/sounds/832535/) | Kinoton |
 | `textura/fita-parando.ogg` | 19.0 s | [Tape stop effect](https://freesound.org/people/not_yr/sounds/680836/) | not_yr |
 
