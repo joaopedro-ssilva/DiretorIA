@@ -20,6 +20,8 @@ Você não ouve. Trabalhe com medida, e peça o ouvido da pessoa antes de fechar
 - Repetiu o efeito? Mude o pedaço (`de`, `ate`), o lado (`lado`) ou o volume, senão vira metralhadora
 - Vento (`passagens/`) antes do movimento, impacto (`graves/`) no quadro em que ele para
 - Quando o texto fala de um som, o som obedece: em `exemplos/feito-por-ia` a bateria para e só volta na palavra "música"
+- Foto entrando: `cliques-e-cameras/vintage-cam.mp3` pra uma, `retro-cam.mp3` pra três seguidas. Revelação: `charge.mp3` sobe a tensão e `flash.mp3` estoura
+- Número que rola: `cliques-e-cameras/gear.mp3`. Tarja ou carimbo que assenta: `heavy-click.mp3`. Essa pasta não tem licença escrita: ver o aviso no catálogo
 - Antes da virada: `subidas/onda-ao-contrario.ogg` ou silêncio. Os dois juntos não
 
 ## Música

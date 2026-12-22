@@ -1,5 +1,9 @@
 # Efeitos sonoros do kit
 
+São 67: 50 de domínio público (primeira tabela) e 17 de um pack gratuito de cliques e câmeras (segunda tabela).
+
+## Domínio público (50)
+
 Todos vieram do [Freesound](https://freesound.org) com licença **CC0 (domínio público)**: podem ser usados em vídeo comercial,
 sem pagar e sem citar ninguém. A coluna "de quem" está aqui por gentileza e pra você conferir a origem.
 
@@ -57,6 +61,31 @@ No `audio.mjs` do seu vídeo, use o nome da primeira coluna: `["objetos/plop.ogg
 | `textura/falha-digital.ogg` | 0.7 s | [Glitch SFX - 0.68 sek.wav](https://freesound.org/people/h0p1r4e7o/sounds/673772/) | h0p1r4e7o |
 | `textura/filme-parando.ogg` | 13.7 s | [Film Pause Effect, Tape Stop](https://freesound.org/people/Kinoton/sounds/832535/) | Kinoton |
 | `textura/fita-parando.ogg` | 19.0 s | [Tape stop effect](https://freesound.org/people/not_yr/sounds/680836/) | not_yr |
+
+## Cliques e câmeras (17)
+
+Pack gratuito que circula na internet como "SFX PACK". Ele veio **sem o nome de quem fez e sem licença escrita**, então não dá pra garantir o uso comercial como nos sons de cima. Num anúncio
+pago ou trabalho de cliente que precise dessa garantia, use a primeira tabela. É de sua autoria? Abra uma *issue* no repositório e a gente credita ou tira.
+
+| Arquivo | Dura | Bate em | Como é e pra quê |
+|---|---|---|---|
+| `cliques-e-cameras/flash.mp3` | 1,9 s | 0,36 s | Golpe grave com ar e cauda longa. Revelação, foto que estoura em branco |
+| `cliques-e-cameras/charge.mp3` | 3,0 s | 0,18 s | Flash carregando: apito que sobe. Tensão antes do `flash.mp3` |
+| `cliques-e-cameras/retro-cam.mp3` | 0,5 s | 0,05, 0,22 e 0,39 s | Três fotos seguidas. Fotos entrando em fila, uma por batida |
+| `cliques-e-cameras/vintage-cam.mp3` | 0,3 s | 0,11 s | Uma foto de câmera antiga. Retrato, documento |
+| `cliques-e-cameras/focus.mp3` | 0,2 s | 0,03 s | Bipe duplo de foco, baixinho. Mira ou contorno que acha o objeto |
+| `cliques-e-cameras/old-flicker.mp3` | 0,7 s | uma batida a cada 0,06 s | Projetor tremendo. Filme antigo entrando |
+| `cliques-e-cameras/bass-woosh.mp3` | 0,5 s | 0,23 s | Vento só grave. Passagem rápida e pesada |
+| `cliques-e-cameras/deep-woosh.mp3` | 1,0 s | 0,20 s | Vento grave com cauda. Câmera que atravessa o cenário |
+| `cliques-e-cameras/gear.mp3` | 0,5 s | uma batida a cada 0,06 s | Catraca. Número rolando, ponteiro |
+| `cliques-e-cameras/mechanical.mp3` | 0,3 s | cinco batidas em 0,2 s | Trava mecânica. Peça encaixando, letra que gira |
+| `cliques-e-cameras/click-3.mp3` | 0,7 s | uma batida a cada 0,17 s | Quatro cliques iguais. Lista de quatro itens |
+| `cliques-e-cameras/heavy-click.mp3` | 0,2 s | 0,06 s | Clique com corpo. Carimbo, tarja que assenta |
+| `cliques-e-cameras/click-4.mp3` | 0,2 s | 0,03 s | Quase uma pancada grave. Palavra assentando |
+| `cliques-e-cameras/tactile.mp3` | 0,3 s | 0,04 s | Botão apertado |
+| `cliques-e-cameras/click-1.mp3` | 0,2 s | 0,09 s | Clique de detalhe |
+| `cliques-e-cameras/click-2.mp3` | 0,3 s | 0,08 s | Dois toques agudos, de detalhe |
+| `cliques-e-cameras/ui-click.mp3` | 0,2 s | 0,04 s | Clique de tela, de aplicativo |
 
 ## Quero um som que não está aqui
 

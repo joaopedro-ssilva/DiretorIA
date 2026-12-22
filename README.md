@@ -73,7 +73,7 @@ reposiciona o vídeo inteiro.
 | Este pacote | grátis |
 | Claude | assinatura paga, [ver planos](https://claude.com/pricing) |
 | ElevenLabs | opcional. O plano grátis é **só pra teste**; uso comercial pede plano pago ([detalhes](guias/3-voz-elevenlabs.md)) |
-| Música, fontes e efeitos do kit | grátis, inclusive em uso comercial ([créditos](CREDITOS.md)) |
+| Música, fontes e efeitos do kit | grátis, inclusive em uso comercial, menos os 17 sons de clique e câmera, que não têm licença escrita ([créditos](CREDITOS.md)) |
 
 ## O que ele não faz
 

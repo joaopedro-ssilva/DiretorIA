@@ -1,7 +1,8 @@
 # 4. Música e efeitos
 
 ## Efeitos sonoros
-O kit traz [50 efeitos](../.claude/skills/motion/kit/sons/CATALOGO.md) de domínio público: papel, caneta, porta, bolha, impacto, vento. Pode usar em anúncio sem pagar e sem citar ninguém.
+O kit traz [67 efeitos](../.claude/skills/motion/kit/sons/CATALOGO.md). São 50 de domínio público (papel, caneta, porta, bolha, impacto, vento): pode usar em anúncio sem pagar e sem citar
+ninguém. E 17 de um pack gratuito de cliques, câmeras e flash, que veio sem licença escrita: pra anúncio pago ou cliente exigente, peça "use só os sons de domínio público".
 
 Quer outro? Procure no [Freesound](https://freesound.org) filtrando a licença por **Creative Commons 0**, baixe (pede cadastro grátis) e arraste pra conversa. Ou peça "cria um efeito de
 chuva na janela": a ElevenLabs faz, gastando créditos.

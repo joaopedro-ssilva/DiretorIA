@@ -52,7 +52,7 @@ Sempre: `referencia/roteiro.md` (texto e gancho), `referencia/movimento.md` (cur
 | `batida.mjs` | Descobre o andamento de uma música |
 | `folha.mjs` | Transforma um vídeo de referência em folhas de quadros |
 | `testar.mjs`, `render.mjs` | Procura erro; fotografa e monta o vídeo |
-| `sons/CATALOGO.md` | 50 efeitos livres |
+| `sons/CATALOGO.md` | 67 efeitos: 50 de domínio público e 17 de um pack sem licença escrita (`cliques-e-cameras`). Anúncio pago ou cliente: preferir os 50, ou avisar a pessoa |
 | `lib/palco.js` | Tela, grão, fontes e o tocador do `index.html` |
 | `lib/cena.js` | `CENA`: curvas, `bloco` e `frase` (texto animado), `passo` (valor por trechos), `tinta`, `risco`, `camera`, `viva` |
 | `lib/luz.js` | `LUZ`: fundo de estúdio, bola polida, sombra, refletor, metal, painel e camada que inclina. Volume sem 3D |
