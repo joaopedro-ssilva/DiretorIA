@@ -1,0 +1,7 @@
+# Exemplo de vídeo comercial, com um negócio inventado: a Sábado, uma lavanderia.
+# bpm 100
+A roupa levou *três* horas do seu sábado.
+[0.3] Lavar. Estender. *Passar*.
+[0.5] Deixa isso com a *gente*.
+[0.4] E fica com o *sol*.
+[0.6] *Sábado*. A sua lavanderia.

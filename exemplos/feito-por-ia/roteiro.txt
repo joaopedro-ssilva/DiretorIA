@@ -1,0 +1,16 @@
+# Exemplo do estilo "fala em cena" na versão estúdio: fundo escuro, luz, volume e letra fina com pesada. A marca é o próprio DiretorIA.
+# bpm 100
+# lê DiretorIA como diretoria
+Ninguém editou esse *vídeo*.
+[0.25] Não teve *câmera*.
+[0.15] Não teve *estúdio*.
+[0.35] Teve uma *frase*.
+[0.45] E a IA *escreveu*, *desenhou*, *animou*, e fez até a *música*.
+[0.5] Mas ela não sabe o que é *bom*.
+[0.3] Você *sabe*.
+{diretor} [0.45] Mais *luz*!
+{diretor} [0.35] Mais *rápido*!
+{diretor} [0.45] *Corta*!
+[0.45] A IA *faz*.
+[0.1] Você *dirige*.
+[0.5] *DiretorIA*.

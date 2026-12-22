@@ -1,0 +1,18 @@
+/* Fontes do kit. Todas livres pra uso comercial (LICENCAS.txt). Trocar pela fonte da marca: pôr o arquivo na pasta do vídeo e mudar aqui ou no index.html */
+@font-face { font-family: Texto; src: url("../fontes/inter-tight.woff2"); font-weight: 100 900; }
+@font-face { font-family: Torre; src: url("../fontes/league-gothic.woff2"); font-stretch: 75% 100%; }
+@font-face { font-family: Mao; src: url("../fontes/nothing-you-could-do.woff2"); }
+@font-face { font-family: Cod; src: url("../fontes/jetbrains-mono.woff2"); font-weight: 100 800; }
+@font-face { font-family: Conversa; src: url("../fontes/bricolage-grotesque.woff2"); font-weight: 200 800; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #0A0A0B; overflow: hidden; }
+#palco { position: absolute; left: 0; top: 0; overflow: hidden; }
+#palco > canvas, #palco > svg, .cheio { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: hidden; }
+#grao { mix-blend-mode: overlay; pointer-events: none; }
+.b { position: absolute; left: 0; top: 0; width: 0; display: flex; justify-content: center; white-space: pre; line-height: 1; font-family: Texto; visibility: hidden; will-change: transform; }
+.b > * { position: absolute; transform: translateY(-50%); }
+.m { clip-path: inset(-60% -30% -16% -30%); }
+.mao { position: absolute; font-family: Mao; white-space: pre; line-height: 1; filter: url(#treme); -webkit-text-stroke: .034em currentColor; will-change: transform; }
+.mao span { display: inline-block; white-space: pre; }
+#riscos { filter: url(#treme); }
+#riscos path { fill: none; stroke-linecap: round; stroke-linejoin: round; }

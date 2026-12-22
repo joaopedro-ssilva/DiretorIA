@@ -1,0 +1,9 @@
+# O que é falado, uma frase por linha. *asterisco* = palavra que cai na batida. [1.5] = pausa antes. {diretor} = segunda voz.
+# bpm 120
+# lê DiretorIA como diretoria
+Eu não sei *editar* vídeo.
+[0.25] Eu só sei *pedir*.
+{diretor} [0.5] Faz essa letra *pular*!
+[2.7] A máquina escreve o *código*.
+[0.3] Mas quem dirige... é *você*.
+[0.7] *DiretorIA*.

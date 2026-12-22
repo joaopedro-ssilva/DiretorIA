@@ -1,0 +1,16 @@
+node_modules/
+# a chave da ElevenLabs nunca sai do seu computador
+.env
+.env.*
+!.env.exemplo
+# coisas que o kit gera
+.render/
+.mudo.mp4
+quadros/
+trecho.mp4
+camada.mov
+audio/
+pronto/
+# seus vídeos são seus: não vão pro repositório por engano
+meus-videos/*
+!meus-videos/LEIA.md

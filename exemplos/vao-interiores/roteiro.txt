@@ -1,0 +1,8 @@
+# Exemplo do estilo "desenho que vira cômodo", sem voz. Marca inventada: Vão, arquitetura de interiores. Sem narração: este é o texto da tela. Os tempos estão em tempos.js, em batidas.
+# bpm 80
+Reforma dá dor de cabeça.
+# em volta do nó: orçamento, pedreiro, prazo, entulho
+Não precisa ser.
+A gente cuida do projeto, da obra, de cada detalhe.
+Você só entra.
+Vão. Arquitetura de interiores. Conta sua ideia no direct.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Lançamento de app (exemplo)</title>
+<!-- Abra com dois cliques pra assistir. O texto está em roteiro.txt, os tempos em fala.js (gerado) e o desenho em cenas.js -->
+<link rel="stylesheet" href="../../.claude/skills/motion/kit/lib/fontes.css">
+<style>
+/* a interface do app, em tamanho de vídeo: tudo grande, com o mínimo de informação */
+#app { position: absolute; inset: 0; font-family: Texto; color: #0E2A20; }
+#app > * { position: absolute; left: 0; top: 0; will-change: transform; }
+#cartao { background: #fff; overflow: hidden; }
+.pessoa { width: 860px; height: 176px; border-radius: 44px; background: #fff; }
+.pessoa > * { position: absolute; top: 50%; transform: translateY(-50%); }
+.rosto { width: 112px; height: 112px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 54px; color: #0E2A20; }
+.nome { left: 176px; font-weight: 700; font-size: 58px; letter-spacing: -.03em; }
+.pago { right: 34px; width: 104px; height: 104px; border-radius: 50%; }
+.valor { font-weight: 800; letter-spacing: -.045em; white-space: pre; font-variant-numeric: tabular-nums; }
+#dedo { width: 120px; height: 120px; border-radius: 50%; background: rgba(14,42,32,.28); border: 5px solid rgba(255,255,255,.9); }
+</style>
+</head><body>
+<div id="palco">
+  <div id="app">
+    <div id="cartao"></div>
+    <div id="botao" class="valor">Rachar</div>
+    <div id="total" class="valor"></div>
+    <div id="dedo"></div>
+  </div>
+</div>
+<script src="../../.claude/skills/motion/kit/lib/palco.js"></script>
+<script src="../../.claude/skills/motion/kit/lib/cena.js"></script>
+<script src="fala.js"></script>
+<script src="tempos.js"></script>
+<script src="cenas.js"></script>
+</body></html>

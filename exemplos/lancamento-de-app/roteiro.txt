@@ -1,0 +1,9 @@
+# Exemplo de lançamento de app, com um produto inventado: o Rachou, que divide a conta do bar.
+# Feito pra funcionar sem voz: cada frase é um texto grande na tela.
+# bpm 110
+A *conta* chegou.
+[0.5] Quem deve *quanto*?
+[0.7] *Rachou*.
+[0.5] Cada um paga o *seu*.
+[1.3] Sem *climão*.
+[0.8] *Rachou*. Divide e pronto.

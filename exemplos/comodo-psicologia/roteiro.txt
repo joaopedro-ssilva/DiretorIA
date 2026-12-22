@@ -1,0 +1,15 @@
+# Exemplo do estilo "desenho que vira cômodo". Marca inventada: Cômodo, psicologia.
+# Tema: dar nome ao que se sente. No escuro tudo é traço e parece monstro; cada nome acende uma luz e o traço vira coisa.
+# bpm 80
+[0.15] Três da *manhã*.
+[0.3] A casa *dorme*.
+[0.1] A sua cabeça, *não*.
+[0.35] No escuro, todo pensamento parece *monstro*.
+[0.45] Mas olha o que acontece quando você dá *nome* pra ele.
+[0.4] Isso é *medo*.
+[0.35] Isso é *cansaço*.
+[0.35] E isso aqui... é *saudade*.
+[0.5] Não *some*.
+[0.15] Mas volta pro *tamanho* dele.
+[0.5] *Terapia* é ter alguém pra acender a luz com você.
+[0.5] *Cômodo*. Psicologia.

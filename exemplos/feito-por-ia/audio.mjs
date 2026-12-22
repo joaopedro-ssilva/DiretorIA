@@ -1,0 +1,20 @@
+// Som do vídeo: voz (se houver), música e um efeito pra cada coisa que se mexe. Rodar depois de voz.mjs e trilha.mjs:
+//   node exemplos/feito-por-ia/audio.mjs        grava audio/mix.wav e audio/sem-musica.wav       --sem-voz  deixa a narração de fora
+// A bateria para antes de "música", e volta junto com a palavra. O único silêncio total é depois da claquete.
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url"; import { mixar } from "../../.claude/skills/motion/kit/mesa.mjs";
+const aqui = path.dirname(fileURLToPath(import.meta.url)); globalThis.window = globalThis; for (const f of ["fala.js", "tempos.js"]) (0, eval)(fs.readFileSync(path.join(aqui, f), "utf8"));
+const comVoz = fs.existsSync(path.join(aqui, "audio/voz.wav")) && !process.argv.includes("--sem-voz"), quique = [T.anima + 0.1, T.anima + 0.44, T.anima + 0.86];
+const sons = [
+  // [arquivo, segundo em que bate, volume em relação à voz, ajustes]
+  ["graves/impacto.ogg", 0.06, -9], ["textura/fita-parando.ogg", 0.2, -19, { de: 1, ate: 2.6, pico: 0 }], ["passagens/vento-grave.ogg", T.cam + 0.02, -9], ["objetos/metal.ogg", T.cam + 0.3, -20, { de: 0, ate: 0.9, pico: 0 }], ["objetos/foto.ogg", T.fecha + 0.08, -5, { de: 0, ate: 0.9 }], ["passagens/vento-2.ogg", T.est - 0.04, -10],
+  ["objetos/interruptor.ogg", T.est + 0.02, -6], ["objetos/plop.ogg", T.est + 0.2, -14], ["objetos/interruptor.ogg", T.apaga, -3], ["graves/sub-curto.ogg", T.apaga + 0.02, -10],
+  ["passagens/deslize.ogg", T.campo + 0.1, -13], ["objetos/teclado.ogg", T.campo + 0.42, -12, { de: 0.05, ate: 0.05 + T.clique - T.campo - 1.0, pico: 0 }], ["objetos/clique-mouse.ogg", T.clique, -4, { de: 0, ate: 0.3 }], ["graves/soco.ogg", T.clique + 0.1, -9], ["passagens/vento-1.ogg", T.clique + 0.2, -12],
+  ["objetos/teclado.ogg", T.clique + 0.62, -13, { de: 2, ate: 2 + T.desenha - T.clique - 0.8, pico: 0, lado: -0.2 }], ["passagens/deslize-curto.ogg", T.desenha - 0.02, -12], ["objetos/caneta-quadro.ogg", T.desenha + 0.02, -15, { de: 0.4, ate: 1, pico: 0 }], ["objetos/bolha.ogg", T.desenha + 0.68, -9],
+  ...quique.map((t, i) => ["objetos/plop.ogg", t, -8 - i, { lado: [-0.4, 0, 0.4][i] }]), ["passagens/vento-3.ogg", T.abre + 0.2, -12], ["graves/impacto.ogg", T.musica + 0.01, -4], ["graves/sub-curto.ogg", T.musica + 0.04, -9], ["objetos/plop.ogg", T.musica + 0.4, -12],
+  ["passagens/vento-curvo.ogg", T.papel + 0.12, -7], ["passagens/vento-4.ogg", T.bom - 0.06, -14], ["graves/soco.ogg", T.bom + 0.14, -5], ["objetos/plop.ogg", T.bom + 0.4, -15], ["graves/impacto-fundo.ogg", T.sabe + 0.25, -8, { de: 0, ate: 2 }], ["passagens/vento-1.ogg", T.sabe + 0.15, -9],
+  ["passagens/redemoinho.ogg", T.palco + 0.2, -15, { fim: T.luz }], ["objetos/interruptor.ogg", T.luz, -2], ["graves/boom.ogg", T.luz + 0.03, -8, { fim: T.corre + 0.3 }], ["passagens/vento-curvo.ogg", T.corre + 0.16, -5], ["passagens/vento-2.ogg", pal(8, 1) + 0.1, -8, { lado: 0.5 }], ["passagens/vento-3.ogg", pal(8, 1) + 0.45, -10, { lado: -0.5 }],
+  ["passagens/vento-grave.ogg", T.claquete + 0.12, -7], ["objetos/porta-pesada.ogg", T.corta, -5, { de: 0, ate: 0.8 }], ["objetos/encaixe.ogg", T.corta, 0], ["graves/soco.ogg", T.corta + 0.01, -4],
+  ["objetos/plop.ogg", pal(10, 2), -14], ["graves/soco.ogg", pal(10, 2) + 0.02, -8], ["passagens/deslize.ogg", T.dirige + 0.1, -10], ["graves/soco.ogg", pal(11, 1) + 0.02, -9], ["subidas/onda-ao-contrario.ogg", pal(12, 0) + 0.16, -11], ["graves/impacto.ogg", pal(12, 0) + 0.2, -3], ["graves/boom.ogg", pal(12, 0) + 0.24, -9], ["objetos/copo-tim.ogg", pal(12, 0) + 0.2, -15],
+];
+const musica = fs.existsSync(path.join(aqui, "audio/musica.wav")) ? { arq: "audio/musica.wav", db: comVoz ? -9 : -3, abafa: [[T.apaga, T.clique, -4], [T.abre, T.musica, -7], [T.papel + 0.3, T.sabe + 0.3, -5], [T.palco + 0.1, T.luz, -9], [T.corta, pal(10, 2), -40]] } : undefined;
+console.log(mixar({ aqui, dur: T.fim, voz: comVoz ? "audio/voz.wav" : undefined, sons: sons.map(([a, t, db, o]) => [a, t, db - (comVoz ? 2.5 : 0), o]), musica }));
