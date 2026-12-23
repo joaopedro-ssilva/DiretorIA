@@ -6,6 +6,7 @@
 | 51 efeitos sonoros do Freesound | CC0, domínio público | Sim | Não |
 | 17 efeitos de `sons/cliques-e-cameras` | Pack gratuito, sem licença escrita. **Não** entra na licença MIT | Sem garantia | Autor desconhecido |
 | Fontes | SIL Open Font License 1.1 | Sim | Não |
+| [three.js](https://threejs.org), o motor de 3D em `lib/three.js` | [MIT](.claude/skills/motion/kit/lib/three-LICENCA.txt) | Sim | Só se redistribuir o pacote |
 | Música do `trilha.mjs` e do `trilha-documentario.mjs` | Criada em código pelo próprio kit | Sim | Não |
 | Fotos, pinturas e filmes de `exemplos/*/arte` | Domínio público e CC0 | Sim, com o cuidado abaixo | Não, mas é bonito citar na legenda |
 | Narração dentro do `som.mp3` dos exemplos | Voz da ElevenLabs. **Não** entra na licença MIT | Não reaproveite: gere a sua | |
@@ -22,7 +23,7 @@ uma pessoa conhecida pra vender produto ainda pode precisar de autorização.
 
 **Fontes:** League Gothic (The League of Moveable Type), Nothing You Could Do (Kimberly Geswein), JetBrains Mono (JetBrains), Inter Tight (Rasmus Andersson e The Inter Project Authors), Bricolage Grotesque
 (Atelier Triay e The Bricolage Grotesque Project Authors), Playfair Display (Claus Eggers Sørensen), Bowlby One (Vernon Adams), Instrument Serif (Instrument), Barlow Condensed (Jeremy Tribby) e Anybody
-(Etcetera Type Co), esta última como base do desenho das letras elásticas em `lib/glifos.js`. Avisos de autoria e texto da licença em
+(Etcetera Type Co), esta última como base do desenho das letras elásticas em `lib/glifos.js`. As letras em volume de `lib/contornos.js` são o contorno da Bricolage Grotesque. Avisos de autoria e texto da licença em
 [`fontes/LICENCAS.txt`](.claude/skills/motion/kit/fontes/LICENCAS.txt).
 
 **Baixados na instalação, não incluídos aqui:** [Playwright](https://playwright.dev) (Apache 2.0) e [ffmpeg](https://ffmpeg.org) pelo pacote ffmpeg-static (GPL 3.0).

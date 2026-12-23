@@ -57,6 +57,9 @@ node $F tratar <pasta> parede --tom=cinza --largura=1500    foto inteira, sem re
 - **Prova na mesa:** documento, foto antiga, marca-texto na linha certa, carimbo. É o que separa de um slide
 - **Número sempre desenhado:** 93 pontos em volta de 1, régua que sobe, contador que rola, luzes que apagam uma a uma
 - **Acabamento igual no filme todo:** grão, borda escura e brilho que vaza. É o que cola uma foto de 1911 num desenho de hoje
+- **A luz obedece à história:** o que ainda vai acender começa apagado de verdade, senão entrega a surpresa
+- **Halo claro em volta do recorte** é resto do fundo: apague só o claro que encosta no lado de fora
+- **Fumaça e poeira cobrindo a troca** têm textura e correm junto com a câmera. Só onde a luz muda muito
 - Crédito e aviso **não entram no vídeo**: vão na legenda do post
 
 ## 4. Montar

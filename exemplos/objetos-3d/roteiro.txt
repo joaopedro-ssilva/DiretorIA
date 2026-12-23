@@ -1,0 +1,9 @@
+# Exemplo de objetos 3D, sem voz: só texto na batida. Os tempos estão em tempos.js, em batidas da música.
+# bpm 120
+Um *celular*
+vira *moeda*,
+que vira *papel*,
+que vira *arame*,
+que vira *sorte*,
+que vira *palavra*.
+E tudo isso é *código*.

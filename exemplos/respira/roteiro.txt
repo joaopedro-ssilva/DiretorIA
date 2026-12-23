@@ -1,0 +1,15 @@
+# Exemplo do estilo "prova ao vivo": o vídeo faz em quem assiste aquilo que está contando. Aqui, a pessoa respira junto com a bola.
+# bpm 84
+[0.1] Você não tava pensando na sua *respiração*.
+[0.3] Agora *tá*.
+[0.35] E enquanto eu falar, ela não volta pro *automático*.
+[0.35] Então *vem*.
+[0.35] *Puxa* o ar.
+[2.3] *Segura*.
+[1.5] E *solta*. Devagar.
+[2.9] O seu ombro *desceu*, né?
+[0.35] Eu nem encostei em *você*.
+[0.25] Foi só uma *bola*, crescendo e diminuindo.
+[0.35] Você não leu sobre respirar. Você *respirou*.
+[0.45] Daqui a um minuto você *esquece*.
+[0.3] Até alguém te *lembrar*.

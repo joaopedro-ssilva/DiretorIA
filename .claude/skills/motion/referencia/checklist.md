@@ -1,5 +1,10 @@
 # Antes de entregar
 
+**Movimento**
+- [ ] `testar.mjs` disse "movimento bom". Reprovado não se entrega nem como prévia
+- [ ] Em cada frase, dá pra dizer em voz alta o que está *acontecendo* na tela, com um verbo: enche, vira, cai, abre. "Aparece" não conta
+- [ ] Pausei em cinco instantes sorteados: em todos existe alguma coisa no meio de uma ação
+
 **História**
 - [ ] Só olhando a folha de quadros (1 por meio segundo), sem som, dá pra entender?
 - [ ] O quadro zero já é bonito e diz do que se trata?
@@ -21,6 +26,7 @@
 
 **Arquivo**
 - [ ] `testar.mjs` sem erro
+- [ ] Final com mais de 30 MB: mande também o `-celular.mp4`, que o kit já grava menor e abre fácil no telefone
 - [ ] Gravado com `--rastro=4`; versão final e versão sem música em `pronto/`
 - [ ] Capa escolhida: um quadro que se lê pequeno
 

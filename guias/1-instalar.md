@@ -38,7 +38,6 @@ Se aparecer a opção de escolher o modelo, use o mais forte que o seu plano per
 Ele instala o que falta, o que inclui um navegador de uns 150 MB, e responde com uma lista de ✓. Quando ele pedir permissão pra rodar alguma coisa, leia e aceite: é ele trabalhando.
 
 **6. Veja se funciona**
-Na pasta `exemplos`, abra `feito-por-ia` e dê dois cliques em `index.html`. Um vídeo abre no navegador. Clique em **Tocar**: tem música e efeitos, e a
-narração não vem junto. O de psicologia, em `comodo-psicologia`, abre do mesmo jeito.
+Na pasta `exemplos`, abra `respira` e dê dois cliques em `index.html`. Um vídeo abre no navegador. Clique em **Tocar** e respire junto: ele tem voz, música e efeitos. Os outros exemplos abrem do mesmo jeito.
 
 Deu certo? Vá pro [guia 2](2-primeiro-video.md). Deu errado? [Problemas comuns](problemas.md).

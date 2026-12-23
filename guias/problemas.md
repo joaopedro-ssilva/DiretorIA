@@ -11,6 +11,10 @@ Primeiro remédio pra quase tudo: escreva **"roda o preparar e resolve o que fal
 | O `index.html` abre em branco | O arquivo foi tirado do lugar | Ele precisa ficar dentro da pasta do DiretorIA, porque usa as peças do kit |
 | O vídeo toca sem som no navegador | A mixagem ainda não foi feita | Peça "faz o som desse vídeo" |
 | Aparece "testando: 40%" por mais de um minuto | Ele está passando por todos os instantes do vídeo atrás de erro. Vídeo com muito desenho ou muita foto demora mais: mini documentário leva vários minutos | Espere: se o número anda, está funcionando |
+| "Movimento reprovado" depois do teste | A tela ficou congelada, ou a cena se repetiu. Ele mostra o segundo | Peça "conserta a cena desse segundo com uma ideia nova". Não peça pra ignorar: é o que deixa vídeo com cara de slide |
+| A gravação parou no meio | O computador dormiu, reiniciou ou o comando passou do limite | Peça "continua a gravação": o que já foi gravado é aproveitado |
+| O vídeo não abre no celular, ou fica carregando | Arquivo grande demais pra internet do telefone | Use o `-celular.mp4`, na mesma pasta |
+| O objeto 3D não aparece | O navegador está com a aceleração gráfica desligada | Abra em outro navegador, ou peça a versão em animação normal |
 | Gravar está muito lento | A versão final tira várias fotos de cada quadro que se mexe, pra dar o borrão de movimento | É normal. Feche outros programas, ou peça uma versão rápida "sem rastro" |
 | O computador trava ao gravar | Muitas janelas ao mesmo tempo | Peça "grava com uma aba só" |
 | "A chave não foi aceita" (401) | Chave cortada, com espaço ou apagada | Cole de novo no arquivo, sem espaço nem aspas |

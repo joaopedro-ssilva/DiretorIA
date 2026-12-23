@@ -29,6 +29,10 @@ Print, foto da loja, cardápio, vídeo que você gosta. Diga **o que** gosta nel
 
 > Esse texto está com cara de robô. Reescreve como eu falaria pra um amigo.
 
+> Me mostra duas ideias bem diferentes antes de começar.
+
+> Em cada cena, me conta o que está se mexendo.
+
 > Mostra parado antes de gravar.
 
 > Volta pra versão de antes.
@@ -38,5 +42,13 @@ Print, foto da loja, cardápio, vídeo que você gosta. Diga **o que** gosta nel
 ## Quando insistir e quando parar
 Três rodadas na mesma cena sem melhorar? O problema costuma ser a ideia, não o acabamento. Peça: "esquece essa cena, me dá três ideias diferentes pra essa frase".
 
+## "Ficou meio parado", "ficou perdido"
+Quase sempre falta ideia, e não efeito. Peça assim:
+
+> Refaz no estilo principal: um objeto só, que vai mudando de papel conforme a fala.
+
+> O que essa cena faz com quem assiste? Se ela só ilustra, me dá outra.
+
 ## E 3D?
-O kit não faz 3D. Dá pra tentar, mas demora, exige muita tentativa e erro e pode levar horas de computador por poucos segundos. Quase sempre uma animação normal bem dirigida resolve melhor.
+O kit faz celular, moeda, dado, papel e palavra em 3D, mas só se você confirmar: demora mais pra gravar e costuma pedir mais tentativas. Ele vai dizer o tempo antes. Pra ver como fica, abra
+`exemplos/objetos-3d`. Quase sempre uma animação normal bem dirigida resolve igual.

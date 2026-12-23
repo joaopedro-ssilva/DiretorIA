@@ -8,6 +8,32 @@
 5. **Um assunto por vez**, ocupando de 60 a 85% da largura. Objeto pequeno boiando no meio parece inacabado
 6. **Dois ou três tipos de passagem** no vídeo inteiro, não um por cena
 
+## Vídeo parado é o defeito número um
+O texto entra, o objeto aparece, e a tela congela até a próxima frase. Parece slide. A régua do kit (`testar.mjs`) reprova quando:
+
+| O que ela mede | Limite |
+|---|---|
+| Tela congelada seguida | Menos de 1 segundo, mesmo em pausa dramática |
+| Tempo parado no vídeo inteiro | Até 12% |
+| Primeiro segundo | Alguma coisa grande já se mexe |
+| Mesma cena de três segundos atrás | A tela precisa ter mudado de verdade |
+
+**Como se conserta, nesta ordem:**
+1. **O objeto muda de papel ou de forma** durante a frase, e não só entre uma e outra. É o que resolve de verdade
+2. **A cena tem uma ação contínua** que combina com a fala: enche, gira, anda, derrete, conta, se aproxima
+3. **Vida de fundo:** a câmera avança devagar (`CENA.camera`), a luz caminha, a poeira sobe, o objeto respira (`CENA.viva`). Sozinha não salva uma cena sem ideia
+4. **Duração menor.** Cena que não tem o que fazer está longa: corte a frase
+
+Tremer, piscar ou balançar tudo passa na régua e continua ruim. A pergunta é "o que está *acontecendo*?", e não "tem pixel mudando?".
+
+## Emendas que ninguém percebe
+- **Iguale antes de trocar.** Mesmo centro, mesmo tamanho, mesma cor de fundo no instante da troca. Diferença de 10 pontos já dá tranco
+- **O que sai de cena sai pros lados ou pra cima.** Caindo, passa por cima do texto, que mora embaixo
+- **Texto em cima de objeto que anda, anda junto** com o mesmo deslocamento
+- **Câmera que avança leva o texto embora:** prenda a letra na tela, e não no mundo
+- **Fumaça, papel ou clarão pra cobrir troca precisam de textura** e de direção. Lisos, parecem defeito. Use em poucas trocas, senão vira tique
+- Olhe cada passagem de 0,1 em 0,1 s (`--quadros=`). É nela que mora o que incomoda sem a pessoa saber dizer por quê
+
 ## Curvas (em `CENA`)
 | Curva | Use em |
 |---|---|

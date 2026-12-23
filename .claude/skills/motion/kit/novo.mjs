@@ -1,7 +1,7 @@
 // Cria a pasta de um vídeo novo a partir de um exemplo:
-//   node .claude/skills/motion/kit/novo.mjs <nome-do-video> --de=fala-em-cena       bomba-no-espaco | cartaz-que-fala | comodo-psicologia | fala-em-cena | feito-por-ia | lancamento-de-app | roubo-da-mona-lisa | vao-interiores
+//   node .claude/skills/motion/kit/novo.mjs <nome-do-video> --de=respira       respira (o principal) | comodo-psicologia | vao-interiores | fala-em-cena | feito-por-ia | lancamento-de-app | roubo-da-mona-lisa | bomba-no-espaco | cartaz-que-fala | objetos-3d (só depois de perguntar)
 import fs from "node:fs"; import path from "node:path"; import { RAIZ, arg, chaves } from "./ferramentas.mjs";
-const nome = (process.argv[2] ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), de = arg("de", "fala-em-cena"), modelo = path.join(RAIZ, "exemplos", de), pasta = path.join(RAIZ, "meus-videos", nome);
+const nome = (process.argv[2] ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), de = arg("de", "respira"), modelo = path.join(RAIZ, "exemplos", de), pasta = path.join(RAIZ, "meus-videos", nome);
 if (!nome || nome.startsWith("de-")) { console.error("uso: novo.mjs <nome-do-video> --de=<exemplo>"); process.exit(2); }
 if (!fs.existsSync(modelo)) { console.error("exemplos: " + fs.readdirSync(path.join(RAIZ, "exemplos")).join(", ")); process.exit(2); } if (fs.existsSync(pasta)) { console.error("Já existe um vídeo com esse nome: meus-videos/" + nome); process.exit(2); }
 fs.mkdirSync(pasta, { recursive: true }); for (const f of ["index.html", "cenas.js", "tempos.js", "roteiro.txt", "fala.js", "audio.mjs", "musica.mjs"].filter((f) => fs.existsSync(path.join(modelo, f)))) fs.writeFileSync(path.join(pasta, f), fs.readFileSync(path.join(modelo, f), "utf8").replaceAll("exemplos/" + de, "meus-videos/" + nome).replace(/ \(exemplo\)/, "").replace('"comVoz":true', '"comVoz":false'));   // a narração do exemplo não vem junto
@@ -14,6 +14,13 @@ fs.writeFileSync(path.join(pasta, "ficha.md"), `# ${nome}
 **Estilo:** ${de}
 **Texto aprovado:** ainda não
 **Voz:** ainda não perguntei (conectar a ElevenLabs, gravar a própria voz ou sem voz)
+**Quer ver o plano antes, ou deixou comigo:** ainda não perguntei
+**A ideia em uma linha, e o que ela faz com quem assiste:**
+
+## Plano de cenas
+
+| Frase | O que aparece | O que se mexe o tempo todo | Como vira a próxima |
+|---|---|---|---|
 
 ## O que já foi decidido
 

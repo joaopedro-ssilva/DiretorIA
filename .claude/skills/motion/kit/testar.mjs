@@ -1,6 +1,6 @@
-// Passa por todos os instantes do vídeo sem gravar e diz se algo quebra. Rodar antes do render final. Leva de 30 s a 2 min, mais em vídeo com muito desenho, e vai mostrando quanto falta.
+// Passa por todos os instantes do vídeo sem gravar e diz se algo quebra e se o vídeo se mexe de verdade (movimento.mjs). Rodar antes do render final. Leva de 30 s a 2 min, mais em vídeo com muito desenho, e vai mostrando quanto falta.
 //   node .claude/skills/motion/kit/testar.mjs <pasta>
-import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import { pathToFileURL } from "node:url"; import { navegador } from "./ferramentas.mjs";
+import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import { pathToFileURL } from "node:url"; import { navegador } from "./ferramentas.mjs"; import { daPagina, mostra } from "./movimento.mjs";
 const pagina = path.join(path.resolve(process.argv[2] ?? "."), "index.html"); if (!fs.existsSync(pagina)) { console.error("Não achei " + pagina); process.exit(2); }
 const nav = await navegador(), erros = new Set(), ABAS = Math.max(1, Math.min(3, os.availableParallelism() - 1)), quebras = {};
 async function aba() {
@@ -13,5 +13,6 @@ await Promise.all(abas.map(async (p) => { while (prox < n) {
   const de = prox, ate = Math.min(n, (prox += 30)), e = await p.evaluate(async ([de, ate]) => { const e = {}; for (let f = de; f < ate; f++) for (const s of [0, 0.25, 0.5]) try { await irPara((f + s) / 30); } catch (x) { (e[x.message] ??= []).push((f + s) / 30); } return e; }, [de, ate]);
   for (const [m, t] of Object.entries(e)) (quebras[m] ??= []).push(...t); feitos += ate - de; if (Date.now() - aviso > 15000) { aviso = Date.now(); console.log(`testando: ${Math.round((100 * feitos) / n)}%`); }
 } }));
-await nav.close(); for (const [m, t] of Object.entries(quebras)) erros.add(`de ${Math.min(...t).toFixed(2)} a ${Math.max(...t).toFixed(2)} s: ${m}`);
-for (const e of erros) console.log("✗ " + e); console.log(erros.size ? `${erros.size} problema(s)` : `✓ ${n} quadros sem erro`); process.exit(erros.size ? 1 : 0);
+for (const [m, t] of Object.entries(quebras)) erros.add(`de ${Math.min(...t).toFixed(2)} a ${Math.max(...t).toFixed(2)} s: ${m}`);
+if (n && !erros.size) console.log("sem erro de código. Medindo o movimento..."); const vivo = n && !erros.size ? await daPagina(abas) : null; await nav.close();
+for (const e of erros) console.log("✗ " + e); console.log(erros.size ? `${erros.size} problema(s)` : `✓ ${n} quadros sem erro`); const bom = !vivo || mostra(vivo); process.exit(erros.size || !bom ? 1 : 0);
